@@ -1,0 +1,26 @@
+# This repo is Animus Pro's releases page: the README and the notice - never music, never source, never a build in git.
+# The installers and the update pieces go up as Release assets, not as files in git.
+
+# audio and video, of any kind
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.aac
+*.ogg
+*.opus
+*.aif
+*.aiff
+*.wma
+*.alac
+*.mp4
+*.mov
+*.mkv
+*.webm
+
+# builds and installers
+*.exe
+*.msi
+*.zip
+*.7z
+*.dll
