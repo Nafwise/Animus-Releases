@@ -24,3 +24,10 @@ Animus Pro is **not open source and is not licensed**. No licence is granted to 
 The installer is offered as-is, for you to try on your own PC, with no warranty of any kind. Use it at your own risk.
 
 See [NOTICE.md](NOTICE.md).
+
+## Third-party software
+
+Animus Pro is built with JUCE 9, under a JUCE Starter licence, and carries other people's open-source software - Python and the
+packages of its audio and AI engine, NVIDIA's CUDA libraries, and more - each under its own licence. Every component and its
+licence is listed in **[THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)**, which is also in every install's folder. Those
+licences' rights are yours in full, whatever NOTICE.md says about Animus Pro itself.
