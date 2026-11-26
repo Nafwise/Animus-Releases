@@ -6,9 +6,14 @@ This repository holds its **releases** and nothing else: no source code, no musi
 
 ## Install
 
-Download `AnimusPro-Setup-<version>.exe` from the newest release that has one, and run it. It installs for you alone, with no
+**Get the installer** from the **[latest release](https://github.com/Nafwise/Animus-Releases/releases/latest)** - or from
+[the website](https://nafwise.github.io/animus-music-tech/pro.html#download) - and run it. It installs for you alone, with no
 admin rights needed, in `%LOCALAPPDATA%\Programs\Animus Pro`. Your library and settings are kept apart from it, in
 `%LOCALAPPDATA%\AnimusPro`, so reinstalling or updating never touches them.
+
+**Check it is the real one.** Each release page gives the installer's SHA-256 fingerprint (GitHub shows it beside the file, and
+the website under its download button). In PowerShell, in the folder you saved it to,
+`Get-FileHash .\AnimusPro-Setup-<version>.exe` prints the same Hash. Only download Animus from here or from the website.
 
 The installer is not signed with a code-signing certificate yet, so Windows SmartScreen may warn about it: **More info > Run anyway**.
 
@@ -17,6 +22,10 @@ The installer is not signed with a code-signing certificate yet, so Windows Smar
 An installed Animus Pro updates itself from here. It checks for a newer release when it starts, offers it, downloads it in the
 background and installs it when you close the app. Every update is signed, and the app checks each file against that signature
 before it installs anything. The `.bin` files in a release are an update's pieces: you never need to download them yourself.
+
+Now and then a release is a **new baseline** - V0.2.020 is one - and cannot arrive as an update: Animus says so in Settings >
+UPDATES and links the release. Uninstall Animus Pro (Settings > Apps > Installed apps), then run the new installer. Your library
+and settings are kept.
 
 ## Unlicensed software - please read
 
@@ -29,5 +38,6 @@ See [NOTICE.md](NOTICE.md).
 
 Animus Pro is built with JUCE 9, under a JUCE Starter licence, and carries other people's open-source software - Python and the
 packages of its audio and AI engine, NVIDIA's CUDA libraries, and more - each under its own licence. Every component and its
-licence is listed in **[THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)**, which is also in every install's folder. Those
+licence is listed in **[THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)** - the newest release's; every install's folder has
+its own version's copy. Those
 licences' rights are yours in full, whatever NOTICE.md says about Animus Pro itself.
