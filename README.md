@@ -11,9 +11,10 @@ This repository holds its **releases** and nothing else: no source code, no musi
 admin rights needed, in `%LOCALAPPDATA%\Programs\Animus Pro`. Your library and settings are kept apart from it, in
 `%LOCALAPPDATA%\AnimusPro`, so reinstalling or updating never touches them.
 
-**Check it is the real one.** Each release page gives the installer's SHA-256 fingerprint (GitHub shows it beside the file, and
-the website under its download button). In PowerShell, in the folder you saved it to,
-`Get-FileHash .\AnimusPro-Setup-<version>.exe` prints the same Hash. Only download Animus from here or from the website.
+**Check it's authentic.** In PowerShell, `(Get-FileHash "$env:USERPROFILE\Downloads\AnimusPro-Setup-<version>.exe").Hash | Set-Clipboard`
+copies the installer's SHA-256 fingerprint. Paste it into [the check on the website](https://nafwise.github.io/animus-music-tech/pro.html#verify),
+which says whether it is the real one (GitHub also shows each installer's fingerprint beside the file). Only download Animus from
+here or from the website.
 
 The installer is not signed with a code-signing certificate yet, so Windows SmartScreen may warn about it: **More info > Run anyway**.
 
