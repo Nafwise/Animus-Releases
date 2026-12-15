@@ -18,6 +18,11 @@ here or from the website.
 
 The installer is not signed with a code-signing certificate yet, so Windows SmartScreen may warn about it: **More info > Run anyway**.
 
+**Animus Pro Lite** (from V0.2.024) is the same app without the stem separator - every deck, effect, controller and skin, and the
+same track analysis - in a far smaller download: `AnimusProLite-Setup-<version>.exe`, in the same releases. It installs in
+`%LOCALAPPDATA%\Programs\Animus Pro Lite`, keeps its library and settings in `%LOCALAPPDATA%\AnimusProLite`, updates itself from here
+too (`manifest-lite.txt`), and sits beside Animus Pro without touching it - run one at a time.
+
 ## Updates
 
 An installed Animus Pro updates itself from here. It checks for a newer release when it starts, offers it, downloads it in the
@@ -40,5 +45,6 @@ See [NOTICE.md](NOTICE.md).
 Animus Pro is built with JUCE 9, under a JUCE Starter licence, and carries other people's open-source software - Python and the
 packages of its audio and AI engine, NVIDIA's CUDA libraries, and more - each under its own licence. Every component and its
 licence is listed in **[THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)** - the newest release's; every install's folder has
-its own version's copy. Those
+its own version's copy. Animus Pro Lite's, without PyTorch or NVIDIA's libraries, are in
+**[THIRD-PARTY-NOTICES-lite.txt](THIRD-PARTY-NOTICES-lite.txt)**. Those
 licences' rights are yours in full, whatever NOTICE.md says about Animus Pro itself.

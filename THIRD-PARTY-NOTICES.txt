@@ -20520,7 +20520,6 @@ cusolverMg64_11.dll
 cusparse64_12.dll
 nvJitLink_120_0.dll
 nvrtc-builtins64_124.dll
-nvrtc.py
 nvrtc64_120_0.dll
 nvToolsExt64_1.dll
 
