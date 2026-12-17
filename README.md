@@ -1,6 +1,8 @@
 # Animus Pro - releases
 
-**Animus Pro** is DJ software for Windows: four decks, stems, FX racks and Auto DJ, with the Numark NS4FX as its controller.
+**Animus Pro** is DJ software for Windows: four decks, stems, FX racks and Auto DJ. It is built around the Numark NS4FX, knows
+Pioneer's DDJ-400, DDJ-FLX4 and DDJ-FLX10 (still being tested), and any other MIDI controller can be mapped. A guide to all of it
+is inside the app: HOW IT WORKS.
 
 This repository holds its **releases** and nothing else: no source code, no music.
 
